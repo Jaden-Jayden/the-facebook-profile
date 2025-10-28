@@ -1,0 +1,43 @@
+body {
+	background-color: #424242;
+	display: flex;
+	margin: auto;
+	width: max-content;
+	height: max-content;
+    padding-top: 20%;
+}
+.carte {
+	background-color: #2f2f2f;
+	border: solid 5px #2f2f2f;
+	display: table;
+	margin: auto;
+	columns: auto;
+	align-items: center;
+	width: max-content;
+	height: max-content;
+    
+}
+.top{
+    display: flex;
+    width: max-content;
+    height: max-content;
+}
+h1{
+    background-color: blue;
+    width: max-content;
+    height: max-content;
+
+}
+.face{
+    display: flex;
+    width: max-content;
+    height: max-content;
+}
+.p{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.facebook{
+    background-color: blue;
+}
