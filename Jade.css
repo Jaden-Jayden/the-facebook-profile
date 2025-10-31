@@ -1,0 +1,331 @@
+* {
+	padding: 0;
+	margin: 0;
+
+	font-family: "Source Code Pro", monospace;
+	letter-spacing: -1px;
+	font-weight: 400;
+	font-size: 12px;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	padding: 15px 15px 15px 15px;
+	height: max-content;
+}
+.carte {
+	border: 1px solid #3b5998;
+	width: 35%;
+	width: 695px;
+	height: max-content;
+	justify-content: center;
+}
+.left {
+	display: flex;
+	flex-direction: column;
+	width: 20%;
+	gap: 4px;
+}
+.right {
+	width: 50%;
+}
+
+.facebook {
+	padding: 20px 10px 20;
+}
+.toprimg {
+	float: left 35px;
+	width: max-content;
+	height: 57.54px;
+	gap: 0px;
+}
+.tbothimg{
+    gap: 0px;
+}
+.p {
+	display: flex;
+	align-items: center;
+	
+	gap: 10px;
+	background-color: #3b5998;
+}
+
+.trt {
+	padding-left: 40px;display: block;
+	color: #d9dfea;
+	background-color: transparent;
+	border: 1px solid transparent;
+    width: 300px;
+	margin-bottom: 1px;
+	float: right;
+	gap: 0px;
+}
+
+.hsgsifl {
+	align-items: center;
+	gap: 2px;
+}
+.midright {
+	display: flex;
+
+	gap: 6px;
+	margin: 16px 12px 12px 12px;
+}
+.sanscredit {
+	width: 158%;
+
+	border: 1px solid #3b5998;
+}
+.bottomleft {
+	border: dashed 1px #3b5998;
+}
+.midlleleft {
+	display: flex;
+
+	flex-direction: column;
+	border: 1px dashed #3b5998;
+	padding: 6px 4px 6px 4px;
+}
+.topleft {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	border: 1px dashed #3b5998;
+	padding: 12px 4px 8px 4px;
+}
+.topimg {
+	width: 50%;
+}
+.bottom {
+	display: flex;
+	padding: 6px 12px 24px 6px;
+	gap: 6px;
+}
+.topright {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	background-color: #3b5998;
+	color: white;
+	padding: 2px;
+}
+.pascentrer {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-top: 16px;
+}
+.credit {
+	margin-left: 120px;
+	display: flex;
+	gap: 12px;
+}
+.markcebg {
+	margin-left: 145px;
+}
+.p2 {
+	margin-left: 50px;
+}
+a {
+	text-decoration: none;
+	color: #538adc;
+}
+a:hover {
+	text-decoration: underline;
+}
+.aligner {
+	display: flex;
+
+	width: 100%;
+}
+.ligne {
+	display: flex;
+	justify-content: space-between;
+	width: 95%;
+}
+.imgleft {
+	width: 100%;
+	height: 519px;
+}
+input {
+	width: 100%;
+	background-color: #d9dfea;
+	border: 1px solid #3b5998;
+	border-radius: 0px;
+}
+.rightleft {
+	width: 35%;
+	gap: 12px;
+	display: flex;
+	flex-direction: column;
+}
+.rightright {
+	width: 65%;
+
+	height: max-content;
+	border: 1px solid #3b5998;
+}
+.titre {
+	display: flex;
+	width: 100%;
+	background-color: #3b5998;
+	color: white;
+	padding-left: 1px;
+	padding-bottom: 2px;
+}
+.picture {
+	border: 1px solid #3b5998;
+}
+table {
+	border-collapse: collapse;
+}
+tr {
+	border: 1px solid #3b5998;
+}
+.connection {
+	border: 1px solid #3b5998;
+}
+.mutualfriend {
+	border: 1px solid #3b5998;
+	text-align: center;
+}
+.Access {
+	border: 1px solid #3b5998;
+	text-align: center;
+}
+.friends {
+	border: 1px solid #3b5998;
+	text-align: center;
+}
+.columns {
+	display: flex;
+	flex-direction: column;
+}
+.haut {
+	display: flex;
+	justify-content: space-between;
+}
+.bas {
+	display: flex;
+	justify-content: space-between;
+}
+.photoguy {
+	width: 100px;
+	height: 100px;
+}
+.photo1 {
+	width: 52px;
+	height: 77px;
+}
+.photo2 {
+	width: 46px;
+	height: 62px;
+}
+.photo3 {
+	width: 53px;
+	height: 38px;
+}
+.photo4 {
+	width: 60px;
+	height: 85px;
+}
+.photo5 {
+	width: 58px;
+	height: 43px;
+}
+.photo6 {
+	width: 48px;
+	height: 61px;
+	padding-left: 4px;
+}
+.center {
+	display: flex;
+	justify-content: center;
+	padding: 6px 0px 6px 0px;
+}
+button {
+	background-color: #538adc;
+	border: none;
+	box-shadow: 1px 1px#3B5998;
+	color: white;
+	padding: 2px 8px 0px 8px;
+}
+.petit {
+	width: 80%;
+}
+h4 {
+	font-weight: bold;
+}
+
+span {
+	color: black;
+}
+span:hover {
+	text-decoration: none;
+}
+.truc {
+	padding: 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 8px;
+	height: 578px;
+	width: 100%;
+}
+.truct {
+	width: fit-content;
+	height: min-content;
+}
+.padding {
+	padding: 5px;
+	padding-left: 4px;
+}
+.gauche {
+	display: flex;
+	flex-direction: column;
+	height: fit-content;
+}
+.droite {
+	display: flex;
+	flex-direction: column;
+	font-family: "Courier New", Courier, monospace;
+	height: fit-content;
+}
+.accountinfo {
+	display: flex;
+	gap: 44px;
+}
+.Basicinfo {
+	display: flex;
+	gap: 50px;
+}
+.contactinfo {
+	display: flex;
+	gap: 56px;
+}
+.Personnalinfo {
+	display: flex;
+	flex-direction: column;
+}
+.topinfo {
+	display: flex;
+}
+.Politicalinfo {
+	display: flex;
+	gap: 25px;
+}
+.musicinfo {
+	display: flex;
+	gap: 31px;
+}
+.moviesinfo {
+	display: flex;
+	gap: 25px;
+}
+.aboutme {
+	display: flex;
+	gap: 68px;
+}
